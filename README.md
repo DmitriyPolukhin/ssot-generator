@@ -31,7 +31,7 @@ SSOT Generator создает "единый источник правды" — �
 
 ```bash
 # Клонируйте репозиторий
-git clone https://github.com/your-username/ssot-generator.git
+git clone https://github.com/DmitriyPolukhin/ssot-generator.git
 
 # Установите зависимости
 cd ssot-generator
